@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>For My Baani 🐝❤️</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Background music -->
+<audio id="bgMusic" loop>
+  <source src="assets/song.mp3" type="audio/mpeg">
+</audio>
+
+<!-- PAGES -->
+<div class="page active" id="page1">
+  <h1>My dear Baani,</h1>
+  <p>
+    Thanks for being in my life.  
+    This is just an attempt to maybe try to convey  
+    1% of the affection and devotion I have to you.
+  </p>
+  <button class="bee-btn" onclick="nextPage()">🐝 Next</button>
+</div>
+
+<div class="page">
+  <h1>You have changed me, forever.</h1>
+  <p>
+    Please stand by me, forever.  
+    My life’s entire picture involves you.
+  </p>
+  <button class="bee-btn" onclick="nextPage()">🐝 Next</button>
+</div>
+
+<div class="page bg-image" style="background-image: url('assets/was.jpg')">
+  <h1>What I was</h1>
+  <button class="bee-btn" onclick="nextPage()">🐝 Next</button>
+</div>
+
+<div class="page bg-image" style="background-image: url('assets/made.jpg')">
+  <h1>What you made me</h1>
+  <button class="bee-btn" onclick="nextPage()">🐝 Next</button>
+</div>
+
+<div class="page bg-video">
+  <video autoplay muted loop>
+    <source src="assets/was.mp4" type="video/mp4">
+  </video>
+  <h1>What I was</h1>
+  <button class="bee-btn" onclick="nextPage()">🐝 Next</button>
+</div>
+
+<div class="page bg-video">
+  <video autoplay muted loop>
+    <source src="assets/made.mp4" type="video/mp4">
+  </video>
+  <h1>What you made of me</h1>
+  <button class="bee-btn" onclick="nextPage()">🐝 Next</button>
+</div>
+
+<div class="page">
+  <h1>Do you love me? 🥺</h1>
+  <button class="bee-btn" onclick="nextPage()">Yes 🐝</button>
+</div>
+
+<div class="page">
+  <h1>Do you know how special you are to me?</h1>
+  <button class="bee-btn" onclick="nextPage()">Tell me 🐝</button>
+</div>
+
+<div class="page">
+  <h1>You are my calm.</h1>
+  <h1>You are my chaos.</h1>
+  <h1>You are my home.</h1>
+  <button class="bee-btn" onclick="nextPage()">🐝 Next</button>
+</div>
+
+<div class="page final">
+  <h1>Will you be my Valentine? ❤️</h1>
+  <button class="bee-btn" onclick="nextPage()">Always 🐝❤️</button>
+</div>
+
+<!-- CELEBRATION PAGE -->
+<div class="page celebration">
+  <h1>YAYYYYY 💖💖💖</h1>
+  <p>
+    You make me the happiest person alive.  
+    I choose you. Today. Tomorrow. Always.
+  </p>
+  <div class="hearts"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
